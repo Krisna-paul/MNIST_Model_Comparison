@@ -15,6 +15,6 @@ Bidirectional LSTM RNN – explores sequential patterns in the image rows for di
 
 #Dataset
 
-**1. MNIST handwritten digit dataset
-2. Contains 60,000 training images and 10,000 test images of size 28x28 pixels
-3. Classes: digits 0–9**
+**1. MNIST handwritten digit dataset  
+  2. Contains 60,000 training images and 10,000 test images of size 28x28 pixels    
+  3. Classes: digits 0–9**   
